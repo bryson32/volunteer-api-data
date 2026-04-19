@@ -31,5 +31,16 @@
       "description": "Assist with organizing and distributing food to local families.",
       "latitude": 33.852,
       "longitude": -118.395
+    },
+    {
+      "id": "4",
+      "organization": "Animal Care Shelter",
+      "title": "Pet Adoption Event Assistance",
+      "distance": 2.9,
+      "date": "2026-04-28",
+      "category": "Animals",
+      "description": "Assist with organizing and supporting a local pet adoption event.",
+      "latitude": 33.855,
+      "longitude": -118.392
     }
   ]
