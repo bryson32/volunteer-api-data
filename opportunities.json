@@ -1,0 +1,35 @@
+[
+    {
+      "id": "1",
+      "organization": "Green Earth Initiative",
+      "title": "Beach Cleanup Drive",
+      "distance": 2.3,
+      "date": "2026-04-20",
+      "category": "Environment",
+      "description": "Help clean up the beach and remove litter from the shoreline.",
+      "latitude": 33.849,
+      "longitude": -118.388
+    },
+    {
+      "id": "2",
+      "organization": "City Library",
+      "title": "Reading Buddies Program",
+      "distance": 1.5,
+      "date": "2026-04-22",
+      "category": "Education",
+      "description": "Read with children and help with early literacy activities.",
+      "latitude": 33.848,
+      "longitude": -118.391
+    },
+    {
+      "id": "3",
+      "organization": "Community Food Bank",
+      "title": "Food Distribution Event",
+      "distance": 3.7,
+      "date": "2026-04-25",
+      "category": "Community",
+      "description": "Assist with organizing and distributing food to local families.",
+      "latitude": 33.852,
+      "longitude": -118.395
+    }
+  ]
